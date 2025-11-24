@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #06293a;
+  background-image: 
+    url("data:image/svg+xml;charset=UTF-8,\
+    <svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'>\
+      <text x='10' y='20' font-size='20' fill='rgba(0,0,0,0.08)'>12 89 45</text>\
+      <text x='40' y='60' font-size='22' fill='rgba(0,0,0,0.06)'>67 23</text>\
+      <text x='70' y='100' font-size='18' fill='rgba(0,0,0,0.07)'>94 15 38</text>\
+    </svg>");
+  background-size: 100px 100px;
+
+}
+body{
+    color: #fff;
+}
+
+
+.inline {
+    display: inline-block;
+    margin-right: 20px;
+}
+.main h1{
+    padding-left: 460px;
+}
+
+.rows {
+    display: flex;
+    margin-left: 29px;
+}
+.cols{
+    
+    margin-left: 29px;
+}
+.solve button{
+    background-color: rgb(126, 122, 122);
+    width: 100%;
+    color: #fff;
+    
+}
+.Matrix button{
+    padding-left: 20px;
+    margin-left: 29px;
+    background-color: rgb(126, 122, 122) ;
+    color: #fff;
+}
+.text-output h2{
+    display: inline;
+    margin-left: 20px;
+    margin-top: auto;
+}
+.methods{
+    color: #fff;
+    
+    
+}
